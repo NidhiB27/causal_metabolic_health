@@ -1,0 +1,14 @@
+# Python 3.13 — versions pinned to the tested environment
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.16.3
+scikit-learn==1.9.0
+statsmodels==0.14.6
+networkx==3.6.1
+matplotlib==3.11.0
+seaborn==0.13.2
+causal-learn==0.1.4.7
+lingam==1.12.2
+dowhy==0.14
+graphviz==0.21
+pydot==4.0.1
